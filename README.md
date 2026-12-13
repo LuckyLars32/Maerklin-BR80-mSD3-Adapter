@@ -13,6 +13,6 @@ Die Schallkapsel habe ich mit einer 0.4er Düse, 0.2mm Layerhöhe und 50% Infill
 
 # Zusammenbau
 Einbauseite immer wie Bedruckung auf der Platiene.   
-Die Wiederstände R1, R2, R3, R4 werden mit den 4x Widerstand 2,2 kΩ Bauform 0207 bestückt.   
+Die Wiederstände R1 und R2 werden mit den 2,2 - 3,3 kΩ Wiederstände bestückt.   
 Die NEM660 Schnittstelle wird mit der 24 Pin Steckleiste mit 1,27mm Raster bestückt.   
 Der Keramikkondensator 1206 mit 1UF muss auf die Pads neben R1 und AUX4
